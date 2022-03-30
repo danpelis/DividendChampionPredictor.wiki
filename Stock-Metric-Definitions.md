@@ -14,8 +14,13 @@ Many brokerage houses offer clients the ability to reinvest dividends in the und
 How much a company pays out in dividends each year relative to its stock price
 
 ### Current Ratio
+A liquidity ratio that measures a company’s ability to pay short-term obligations or those due within one year.
+Tells investors and analysts how a company can maximize the current assets on its balance sheet to satisfy its current debt and other payables.
 
 ### Dividend Payout Ratio
+The ratio of the total amount of dividends paid out to shareholders relative to the net income of the company.
+A new, growth-oriented company that aims to expand would be expected to reinvest most or all of its earnings and could be forgiven for having a low or even zero payout ratio.
+Also useful for assessing a dividend's sustainability
 
 
  
